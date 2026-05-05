@@ -2,13 +2,15 @@ using System;
 
 namespace ContaCorrente.ConsoleApp.Entidades;
 
-public static class Conta
+public class Conta
 {
-    public static int id = 1;
-    public static decimal saldo = 1200;
-    public static decimal limiteDebito = 800;
+    public int id;
 
-    public static void Sacar()
+    public string titular;
+    public decimal saldo;
+    public decimal limiteDebito;
+
+    public void Sacar(decimal valorSaque)
     {
         decimal limiteSaque = saldo + limiteDebito;
 
@@ -25,7 +27,7 @@ public static class Conta
 
     }
 
-    public static void Depositar(valorDeposito)
+    public void Depositar(decimal valorDeposito)
     {
         saldo += valorDeposito;
 
@@ -33,7 +35,23 @@ public static class Conta
         Console.ReadLine();
     }
 
-    public static void VisualizarSaldo()
+    public void Transferir(decimal valorTransferencia, Conta contaDestino)
+    {
+        decimal limiteSaque = saldo + limiteDebito;
+
+        if (valorTransferencia > limiteSaque)
+        {
+            Console.WriteLine("Não foi possivel fazer a transferencia. O limite foi ultrapassado");
+            Console.ReadLine();
+            return;
+        }
+
+        this.Sacar(valorTransferencia);
+        contaDestino.Depositar(valorTransferencia);
+
+    }
+
+    public void VisualizarSaldo()
     {
         Console.WriteLine($"O saldo da conta é de R${saldo}.");
         Console.ReadLine();
