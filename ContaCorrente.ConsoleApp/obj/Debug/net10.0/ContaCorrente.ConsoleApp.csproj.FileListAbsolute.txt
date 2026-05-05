@@ -1,0 +1,14 @@
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\ContaCorrente\ContaCorrente.ConsoleApp\bin\Debug\net10.0\ContaCorrente.ConsoleApp.exe
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\ContaCorrente\ContaCorrente.ConsoleApp\bin\Debug\net10.0\ContaCorrente.ConsoleApp.deps.json
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\ContaCorrente\ContaCorrente.ConsoleApp\bin\Debug\net10.0\ContaCorrente.ConsoleApp.runtimeconfig.json
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\ContaCorrente\ContaCorrente.ConsoleApp\bin\Debug\net10.0\ContaCorrente.ConsoleApp.dll
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\ContaCorrente\ContaCorrente.ConsoleApp\bin\Debug\net10.0\ContaCorrente.ConsoleApp.pdb
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\ContaCorrente\ContaCorrente.ConsoleApp\obj\Debug\net10.0\ContaCorrente.ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\ContaCorrente\ContaCorrente.ConsoleApp\obj\Debug\net10.0\ContaCorrente.ConsoleApp.AssemblyInfoInputs.cache
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\ContaCorrente\ContaCorrente.ConsoleApp\obj\Debug\net10.0\ContaCorrente.ConsoleApp.AssemblyInfo.cs
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\ContaCorrente\ContaCorrente.ConsoleApp\obj\Debug\net10.0\ContaCorrente.ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\ContaCorrente\ContaCorrente.ConsoleApp\obj\Debug\net10.0\ContaCorrente.ConsoleApp.dll
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\ContaCorrente\ContaCorrente.ConsoleApp\obj\Debug\net10.0\refint\ContaCorrente.ConsoleApp.dll
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\ContaCorrente\ContaCorrente.ConsoleApp\obj\Debug\net10.0\ContaCorrente.ConsoleApp.pdb
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\ContaCorrente\ContaCorrente.ConsoleApp\obj\Debug\net10.0\ContaCorrente.ConsoleApp.genruntimeconfig.cache
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\ContaCorrente\ContaCorrente.ConsoleApp\obj\Debug\net10.0\ref\ContaCorrente.ConsoleApp.dll
